@@ -98,10 +98,8 @@ for (const issue of issues) {
 
   // Keep Issue open/closed state consistent with status:* labels.
   if (issue.state === 'closed') {
-    if (!labels.includes('status:done')) {
-      STATUSES.filter((s) => s !== 'status:done' && labels.includes(s)).forEach((s) => remove.add(s));
-      add.add('status:done');
-    }
+    STATUSES.filter((s) => s !== 'status:done' && labels.includes(s)).forEach((s) => remove.add(s));
+    if (!labels.includes('status:done')) add.add('status:done');
   } else if (labels.includes('status:done')) {
     // Reopened issue: move back to todo. Otherwise status:done means "close this issue".
     if (issue.state_reason === 'reopened') {
