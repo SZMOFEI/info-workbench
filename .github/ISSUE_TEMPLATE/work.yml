@@ -1,0 +1,22 @@
+name: 作品 / 项目
+description: 对外展示的作品条目，会自动出现在作品集合页面
+title: "[作品] "
+labels: ["type:work", "status:in-progress", "P2"]
+body:
+  - type: input
+    id: due
+    attributes:
+      label: 目标日期
+      description: 格式 YYYY-MM-DD；可留空
+      placeholder: "2026-12-31"
+  - type: input
+    id: link
+    attributes:
+      label: 作品链接
+      description: 线上地址或仓库地址，可留空
+      placeholder: "https://..."
+  - type: textarea
+    id: notes
+    attributes:
+      label: 简介
+      placeholder: 一句话说明 + 技术栈 + 亮点...

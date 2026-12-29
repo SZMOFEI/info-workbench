@@ -1,0 +1,19 @@
+[
+  { "name": "type:task", "color": "1f6feb", "description": "任务 / 待办" },
+  { "name": "type:work", "color": "8250df", "description": "作品 / 项目，展示在作品集合" },
+  { "name": "type:info", "color": "0e8a16", "description": "信息条目 / 资料" },
+  { "name": "status:backlog", "color": "ededed", "description": "待整理" },
+  { "name": "status:todo", "color": "d4c5f9", "description": "待办" },
+  { "name": "status:in-progress", "color": "fbca04", "description": "进行中" },
+  { "name": "status:review", "color": "5319e7", "description": "待验收 / 待裁定" },
+  { "name": "status:done", "color": "0e8a16", "description": "完成（会自动关闭 Issue）" },
+  { "name": "P0", "color": "b60205", "description": "最高优先级 / 已逾期" },
+  { "name": "P1", "color": "d93f0b", "description": "高优先级 / 临期或滞留" },
+  { "name": "P2", "color": "fbca04", "description": "中优先级（默认）" },
+  { "name": "P3", "color": "c5def5", "description": "低优先级" },
+  { "name": "overdue", "color": "b60205", "description": "已过截止日期，由自动化维护" },
+  { "name": "needs-attention", "color": "d93f0b", "description": "超过 14 天无更新，由自动化维护" },
+  { "name": "auto-escalated", "color": "f9d0c4", "description": "曾被自动升级，可用于筛选复盘" },
+  { "name": "blocked", "color": "e99695", "description": "被其他事项阻塞，会触发优先级升级" },
+  { "name": "hide-from-portfolio", "color": "ededed", "description": "不在作品集合页面展示" }
+]

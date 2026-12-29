@@ -1,0 +1,16 @@
+name: 信息条目
+description: 资料、链接、笔记；按待核实 → 已核实 → 归档流转
+title: "[信息] "
+labels: ["type:info", "status:backlog", "P3"]
+body:
+  - type: input
+    id: due
+    attributes:
+      label: 复核日期
+      description: 格式 YYYY-MM-DD；可留空
+      placeholder: "2027-01-31"
+  - type: textarea
+    id: notes
+    attributes:
+      label: 内容 / 来源链接
+      placeholder: 摘录、来源、为什么值得记...
