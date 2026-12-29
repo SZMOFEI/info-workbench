@@ -103,8 +103,11 @@ for (const issue of issues) {
       add.add('status:done');
     }
   } else if (labels.includes('status:done')) {
-    remove.add('status:done');
-    add.add('status:todo');
+    // Reopened issue: move back to todo. Otherwise status:done means "close this issue".
+    if (issue.state_reason === 'reopened') {
+      remove.add('status:done');
+      add.add('status:todo');
+    }
   } else if (!STATUSES.some((s) => labels.includes(s))) {
     add.add('status:todo');
   }
